@@ -173,10 +173,7 @@ adb shell input tap 540 674
 adb shell screencap -p /sdcard/s3.png && adb pull /sdcard/s3.png scenario3_detail.png
 ```
 
-### 📸 Captures attendues
-- `scenario1_accueil.png`
-- `scenario2_recherche.png`
-- `scenario3_detail.png`
+<img width="2552" height="1401" alt="image" src="https://github.com/user-attachments/assets/074b5aa0-96eb-402a-a062-0409f1f3a17d" />
 
 ---
 
