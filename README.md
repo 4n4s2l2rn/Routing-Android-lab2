@@ -384,7 +384,7 @@ fastboot boot magisk_patched.img    # Boot temporaire (pas de flash)
 
 | Champ | Valeur |
 |-------|--------|
-| **Date / Auteur** | *[À compléter]* |
+| **Date / Auteur** | *anas* |
 | **Support** | AVD Pixel 4 API 33 |
 | **Version Android / API** | Android 13 (API 33) |
 | **Application + version** | MyTestApp v1.0 |
@@ -396,14 +396,7 @@ fastboot boot magisk_patched.img    # Boot temporaire (pas de flash)
 | **Reset effectué** | ✅ Oui — Wipe Data via Device Manager |
 | **Preuve du reset** | Capture de l'assistant de configuration initial |
 
-### 📸 Captures à inclure dans le dépôt GitHub
-- `captures/app_lancee.png`
-- `captures/adb_root_result.png`
-- `captures/verifiedbootstate.png`
-- `captures/scenario1_accueil.png`
-- `captures/scenario2_recherche.png`
-- `captures/scenario3_detail.png`
-- `captures/wipe_proof.png`
+
 
 > **Importance :** en sécurité, **la documentation est aussi importante que le test lui-même**. Sans traçabilité, un test n'a pas de valeur probante.
 
@@ -424,8 +417,7 @@ adb emu avd wipe-data
 ### ⚠️ Pourquoi c'est crucial
 Ne pas réinitialiser l'environnement revient à **laisser des produits chimiques sur les paillasses d'un labo** : dangereux pour la prochaine personne et source de contamination des futurs résultats.
 
-### 📸 Preuve de reset
-Capture d'écran de l'**assistant initial Android** ou du premier écran de configuration après redémarrage.
+
 
 ---
 
@@ -541,9 +533,9 @@ fastboot erase userdata    # Puis redémarrer
 - [OWASP MASTG](https://mas.owasp.org/MASTG/)
 
 ### 📝 Signature
-**Auteur :** *[Votre nom]*
-**Date :** *[jj/mm/aaaa]*
-**Signature :** _______________________
+**Auteur :**aourik anas**
+**Date :**19/04 **
+
 
 ---
 
